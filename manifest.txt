@@ -1,0 +1,4 @@
+versionName=2027.0.2
+versionCode=20637
+apkSha256=8cffd02882513a4ada55f5b1aa849dbe3f301a49530b8acd1f81f1eefbf70d5d
+apkSize=70891512
