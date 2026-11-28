@@ -1,4 +1,8 @@
-versionName=2027.0.2
-versionCode=20637
-apkSha256=8cffd02882513a4ada55f5b1aa849dbe3f301a49530b8acd1f81f1eefbf70d5d
-apkSize=70891512
+versionName=2027.0.3
+versionCode=20638
+apkSha256=12d132e55a7ecbdaac3709aec090cb52e71318dfae5a69007e7162d06c2a176b
+apkSize=70895608
+patch.20637.url=https://github.com/crazyrecapp/crazy-rec-updates/releases/download/update-20638/20637-to-20638.crp
+patch.20637.baseSha256=8cffd02882513a4ada55f5b1aa849dbe3f301a49530b8acd1f81f1eefbf70d5d
+patch.20637.sha256=47cc390656e57803c8ecabcefe439cea06b2b74a92b768e30c29a40c3eef5ee1
+patch.20637.size=1049260
